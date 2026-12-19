@@ -1,0 +1,8 @@
+{
+  "name": "AppiumTest_Andriod_Automation",
+  "tests": 58,
+  "result": "55 passed · 3 skipped · emulator",
+  "passed": 55,
+  "skipped": 3,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
